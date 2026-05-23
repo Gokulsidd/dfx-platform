@@ -1,0 +1,24 @@
+{
+  "name": "dfx-platform",
+  "private": true,
+  "packageManager": "pnpm@11.2.2",
+  "scripts": {
+    "preinstall": "npx only-allow pnpm",
+    "dev":        "turbo run dev",
+    "build":      "turbo run build",
+    "lint":       "turbo run lint",
+    "type-check": "turbo run type-check",
+    "clean":      "turbo run clean",
+    "dev:docws":  "turbo run dev --filter=documentworkspace",
+    "dev:search": "turbo run dev --filter=documentsearch",
+    "dev:email":  "turbo run dev --filter=email-manager",
+    "dev:report": "turbo run dev --filter=reporting"
+  },
+  "devDependencies": {
+    "turbo": "latest"
+  },
+  "engines": {
+    "node": ">=20",
+    "pnpm": ">=9"
+  }
+}

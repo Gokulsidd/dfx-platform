@@ -1,0 +1,8 @@
+"node_modules\n.turbo\n.next\ndist" 
+node_modules
+.turbo
+.next
+dist
+*.local
+.env.local
+.env.*.local

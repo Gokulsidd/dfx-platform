@@ -1,0 +1,12 @@
+{
+  "name": "@dfx/store",
+  "version": "0.0.1",
+  "private": true,
+  "main": "./src/index.js",
+  "dependencies": {
+    "zustand": "^4"
+  },
+  "peerDependencies": {
+    "react": "^18.0.0 || ^19.0.0"
+  }
+}

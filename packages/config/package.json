@@ -1,0 +1,11 @@
+{
+  "name": "@dfx/config",
+  "version": "0.0.1",
+  "private": true,
+  "main": "./src/index.js",
+  "exports": {
+    ".": "./src/index.js",
+    "./eslint-base": "./eslint-base.js",
+    "./tailwind": "./tailwind.config.js"
+  }
+}
